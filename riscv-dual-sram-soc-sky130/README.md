@@ -250,7 +250,7 @@ run.bat 1
 
 ---
 
-### Running the OpenLane Physical Design Flow (RTL-to-GDSII)
+### Running the OpenLane Physical Design Flow (RTL-to-GDSII) 
 
 #### Option 1: Inside an OpenLane Environment (Lab / Cloud VM)
 ```bash
