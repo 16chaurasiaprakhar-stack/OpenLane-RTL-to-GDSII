@@ -6,7 +6,7 @@
 
 ---
 
-## Physical Layout & Silicon Gallery
+## Physical Layout & Silicon Gallery [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/16chaurasiaprakhar-stack/openlane-rtl-to-gdsii?utm_source=readme&utm_medium=badge)
 
 | Chip Floorplan (Macro Placement & PDN) | Full-Chip Detailed Routing (KLayout) |
 | :---: | :---: |
