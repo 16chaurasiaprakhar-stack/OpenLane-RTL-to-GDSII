@@ -1,4 +1,4 @@
-# Tapeout-Ready 32-Bit RISC-V SoC Subsystem with Dual OpenRAM SRAM Macros on SkyWater 130nm
+# Tapeout-Ready 32-Bit RISC-V SoC Subsystem with Dual OpenRAM SRAM Macros on SkyWater 130nm 
 
 **Process Technology:** SkyWater 130nm CMOS (`sky130_fd_sc_hd`)  
 **Design Architecture:** 32-bit RISC-V RV32I Processor + Dual 1KB OpenRAM SRAM Macros  
